@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Lincoln&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Commits  : 3093, Total PRs: 1323, Total PRs Merged: 1290, Total Issues: 15, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Commits  : 3103, Total PRs: 1338, Total PRs Merged: 1303, Total Issues: 15, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 70.84258792112468;
+        stroke-dashoffset: 70.80867808821088;
       }
     }
   
